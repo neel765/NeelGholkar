@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neel Gholkar | Portfolio</title><!-- Google Fonts -->
+ <link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.png">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"><!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script><!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app-wrapper" class="h-full w-full overflow-auto"><!-- Navigation -->
+   <nav class="fixed top-0 left-0 right-0 z-50 glass-effect">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+     <div class="code-block text-xl font-bold text-white"><span class="text-indigo-400">&lt;</span><span id="nav-name">NG</span><span class="text-indigo-400">/&gt;</span>
+     </div>
+     <div class="flex gap-8"><a href="#about" class="nav-link text-gray-300 hover:text-white transition-colors">About</a> <a href="#skills" class="nav-link text-gray-300 hover:text-white transition-colors">Skills</a> <a href="#projects" class="nav-link text-gray-300 hover:text-white transition-colors">Projects</a> <a href="#contact" class="nav-link text-gray-300 hover:text-white transition-colors">Contact</a>
+     </div>
+    </div>
+   </nav><!-- Hero Section -->
+   <header class="min-h-screen flex items-center justify-center relative px-6 pt-20"><!-- Floating shapes -->
+    <div class="absolute top-20 left-10 w-20 h-20 rounded-full bg-indigo-500/20 animate-float blur-xl"></div>
+    <div class="absolute bottom-40 right-20 w-32 h-32 rounded-full bg-purple-500/20 animate-float-delayed blur-xl"></div>
+    <div class="absolute top-40 right-40 w-16 h-16 rounded-full bg-pink-500/20 animate-float blur-xl" style="animation-delay: 1s;"></div>
+    <div class="text-center relative z-10 section-animate">
+     <div class="mb-6"><span class="code-block text-indigo-400 text-lg">// Hello, World! I'm</span>
+     </div>
+     <h1 id="hero-name" class="text-6xl md:text-8xl font-bold mb-4 gradient-text hero-font">Neel Gholkar</h1>
+     <div class="h-12 flex items-center justify-center mb-8">
+      <p id="hero-title" class="text-2xl md:text-3xl text-gray-300 typing-effect hero-font">Frontend Developer • React Native Developer</p>
+     </div>
+     <p id="hero-tagline" class="text-lg text-gray-400 max-w-xl mx-auto mb-10 hero-font">Founder of Rabnex Innovations, building scalable web, mobile, and automation solutions. Shortlisted for Smart India Hackathon 2025.</p>
+     <div class="flex gap-4 justify-center"><a href="#projects" class="px-8 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium transition-all hover:scale-105 animate-pulse-glow"> View My Work </a> <a href="#contact" class="px-8 py-3 border border-indigo-500 text-indigo-400 hover:bg-indigo-500/10 rounded-lg font-medium transition-all hover:scale-105"> Get In Touch </a>
+     </div>
+    </div><!-- Scroll indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2">
+     <div class="w-6 h-10 border-2 border-gray-500 rounded-full flex justify-center pt-2">
+      <div class="w-1 h-3 bg-indigo-500 rounded-full animate-bounce"></div>
+     </div>
+    </div>
+   </header><!-- About Section -->
+   <section id="about" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+     <div class="flex flex-col lg:flex-row gap-12 items-center">
+      <div class="lg:w-1/2 section-animate">
+       <div class="relative">
+        <div class="w-72 h-72 mx-auto relative">
+         <div class="w-full h-full rounded-2xl glass-effect p-6 flex flex-col justify-center items-center animate-pulse-glow">
+          <svg class="w-24 h-24 text-indigo-400 mb-4" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+          </svg>
+          <div class="code-block text-sm text-gray-400"><span class="text-pink-400">const</span> <span class="text-indigo-300">developer</span> = {<br>
+            &nbsp;&nbsp;<span class="text-green-400">passionate</span>: <span class="text-yellow-400">true</span><br>
+            };
+          </div>
+         </div>
+         <div class="absolute -bottom-4 -right-4 w-20 h-20 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-3xl">
+          🚀
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="lg:w-1/2"><span class="code-block text-indigo-400 text-sm">// about_me.js</span>
+       <h2 class="text-4xl font-bold text-white mt-2 mb-6 hero-font">About <span class="gradient-text">Me</span></h2>
+       <p id="about-text" class="text-gray-300 text-lg leading-relaxed mb-6 hero-font">Computer Engineering student and founder of <strong>Rabnex Innovations</strong>, building scalable web, mobile, and automation solutions. Shortlisted for <strong>Smart India Hackathon 2025</strong> (BSF Smart Tracker). Passionate about clean UI, animations, and real-world applications.</p>
+       <div class="flex gap-4">
+        <div class="glass-effect rounded-lg p-4 text-center flex-1">
+         <div class="text-3xl font-bold gradient-text">
+          SIH
+         </div>
+         <div class="text-gray-400 text-sm">
+          2025 Finalist
+         </div>
+        </div>
+        <div class="glass-effect rounded-lg p-4 text-center flex-1">
+         <div class="text-3xl font-bold gradient-text">
+          10+
+         </div>
+         <div class="text-gray-400 text-sm">
+          Projects Built
+         </div>
+        </div>
+        <div class="glass-effect rounded-lg p-4 text-center flex-1">
+         <div class="text-3xl font-bold gradient-text">
+          1
+         </div>
+         <div class="text-gray-400 text-sm">
+          Startup Founded
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Skills Section -->
+   <section id="skills" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+     <div class="text-center mb-16"><span class="code-block text-indigo-400 text-sm">// skills.config</span>
+      <h2 class="text-4xl font-bold text-white mt-2 hero-font">Tech <span class="gradient-text">Stack</span></h2>
+     </div>
+     <div class="grid md:grid-cols-2 gap-8"><!-- Frontend -->
+      <div class="glass-effect rounded-2xl p-8 card-hover">
+       <div class="flex items-center gap-3 mb-6">
+        <div class="w-12 h-12 bg-indigo-500/20 rounded-xl flex items-center justify-center">
+         <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+         </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-white">Frontend Development</h3>
+       </div>
+       <div class="space-y-4">
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">HTML / CSS</span> <span class="text-indigo-400">90%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 90%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">JavaScript</span> <span class="text-indigo-400">80%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 80%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">React / Next.js</span> <span class="text-indigo-400">75%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 75%;"></div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Mobile -->
+      <div class="glass-effect rounded-2xl p-8 card-hover">
+       <div class="flex items-center gap-3 mb-6">
+        <div class="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center">
+         <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+         </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-white">Mobile Development</h3>
+       </div>
+       <div class="space-y-4">
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">React Native</span> <span class="text-purple-400">75%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full" style="width: 75%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">Mobile UI/UX</span> <span class="text-purple-400">85%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full" style="width: 85%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">Cross-Platform Dev</span> <span class="text-purple-400">70%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full" style="width: 70%;"></div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Backend & Database -->
+      <div class="glass-effect rounded-2xl p-8 card-hover">
+       <div class="flex items-center gap-3 mb-6">
+        <div class="w-12 h-12 bg-pink-500/20 rounded-xl flex items-center justify-center">
+         <svg class="w-6 h-6 text-pink-400" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
+         </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-white">Backend &amp; Database</h3>
+       </div>
+       <div class="space-y-4">
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">Firebase</span> <span class="text-pink-400">70%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-pink-500 to-red-500 rounded-full" style="width: 70%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">MySQL</span> <span class="text-pink-400">70%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-pink-500 to-red-500 rounded-full" style="width: 70%;"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between text-sm mb-1"><span class="text-gray-300">API Integration</span> <span class="text-pink-400">75%</span>
+         </div>
+         <div class="h-2 bg-gray-700 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-pink-500 to-red-500 rounded-full" style="width: 75%;"></div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Other Skills -->
+      <div class="glass-effect rounded-2xl p-8 card-hover">
+       <div class="flex items-center gap-3 mb-6">
+        <div class="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center">
+         <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+         </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-white">Other Skills</h3>
+       </div>
+       <div class="flex flex-wrap gap-2"><span class="px-4 py-2 bg-green-500/10 border border-green-500/30 text-green-300 rounded-lg text-sm">Automation</span> <span class="px-4 py-2 bg-green-500/10 border border-green-500/30 text-green-300 rounded-lg text-sm">UI/UX Design</span> <span class="px-4 py-2 bg-green-500/10 border border-green-500/30 text-green-300 rounded-lg text-sm">Git</span> <span class="px-4 py-2 bg-green-500/10 border border-green-500/30 text-green-300 rounded-lg text-sm">Responsive Design</span> <span class="px-4 py-2 bg-green-500/10 border border-green-500/30 text-green-300 rounded-lg text-sm">Animations</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Projects Section -->
+   <section id="projects" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+     <div class="text-center mb-16"><span class="code-block text-indigo-400 text-sm">// featured_projects.map()</span>
+      <h2 class="text-4xl font-bold text-white mt-2 hero-font">Recent <span class="gradient-text">Work</span></h2>
+     </div>
+     <div class="grid md:grid-cols-2 gap-8"><!-- Project 1 -->
+      <div class="project-card glass-effect rounded-2xl overflow-hidden card-hover group">
+       <div class="h-48 bg-gradient-to-br from-indigo-600 to-purple-700 relative overflow-hidden">
+        <div class="absolute inset-0 flex items-center justify-center">
+         <svg class="w-20 h-20 text-white/30" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+         </svg>
+        </div>
+        <div class="absolute top-4 right-4 px-3 py-1 bg-indigo-500/90 text-white text-xs rounded-full font-semibold">
+         Startup
+        </div>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-semibold text-white mb-2">Rabnex Innovations</h3>
+        <p class="text-gray-400 text-sm mb-4">Startup delivering real-world web, mobile &amp; automation solutions for businesses and entrepreneurs.</p>
+        <div class="flex flex-wrap gap-2"><span class="px-2 py-1 bg-indigo-500/20 text-indigo-300 rounded text-xs">Web Dev</span> <span class="px-2 py-1 bg-indigo-500/20 text-indigo-300 rounded text-xs">Mobile</span> <span class="px-2 py-1 bg-indigo-500/20 text-indigo-300 rounded text-xs">Automation</span>
+        </div>
+       </div>
+      </div><!-- Project 2 -->
+      <div class="project-card glass-effect rounded-2xl overflow-hidden card-hover group" style="animation-delay: 0.1s;">
+       <div class="h-48 bg-gradient-to-br from-purple-600 to-pink-700 relative overflow-hidden">
+        <div class="absolute inset-0 flex items-center justify-center">
+         <svg class="w-20 h-20 text-white/30" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+         </svg>
+        </div>
+        <div class="absolute top-4 right-4 px-3 py-1 bg-yellow-500/90 text-gray-900 text-xs rounded-full font-semibold">
+         SIH 2025
+        </div>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-semibold text-white mb-2">BSF Smart Tracker</h3>
+        <p class="text-gray-400 text-sm mb-4">Smart India Hackathon 2025 shortlisted project - intelligent tracking system for BSF operations.</p>
+        <div class="flex flex-wrap gap-2"><span class="px-2 py-1 bg-purple-500/20 text-purple-300 rounded text-xs">IoT</span> <span class="px-2 py-1 bg-purple-500/20 text-purple-300 rounded text-xs">Tracking</span> <span class="px-2 py-1 bg-purple-500/20 text-purple-300 rounded text-xs">Security</span>
+        </div>
+       </div>
+      </div><!-- Project 3 -->
+      <div class="project-card glass-effect rounded-2xl overflow-hidden card-hover group" style="animation-delay: 0.2s;">
+       <div class="h-48 bg-gradient-to-br from-pink-600 to-red-700 relative overflow-hidden">
+        <div class="absolute inset-0 flex items-center justify-center">
+         <svg class="w-20 h-20 text-white/30" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+         </svg>
+        </div>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-semibold text-white mb-2">Laybhari Food Products</h3>
+        <p class="text-gray-400 text-sm mb-4">Responsive business website with modern design and smooth user experience for food industry client.</p>
+        <div class="flex flex-wrap gap-2"><span class="px-2 py-1 bg-pink-500/20 text-pink-300 rounded text-xs">HTML/CSS</span> <span class="px-2 py-1 bg-pink-500/20 text-pink-300 rounded text-xs">JavaScript</span> <span class="px-2 py-1 bg-pink-500/20 text-pink-300 rounded text-xs">Responsive</span>
+        </div>
+       </div>
+      </div><!-- Project 4 -->
+      <div class="project-card glass-effect rounded-2xl overflow-hidden card-hover group" style="animation-delay: 0.3s;">
+       <div class="h-48 bg-gradient-to-br from-green-600 to-teal-700 relative overflow-hidden">
+        <div class="absolute inset-0 flex items-center justify-center">
+         <svg class="w-20 h-20 text-white/30" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 10V3L4 14h7v7l9-11h-7z" />
+         </svg>
+        </div>
+       </div>
+       <div class="p-6">
+        <h3 class="text-xl font-semibold text-white mb-2">Smartgrid Campus</h3>
+        <p class="text-gray-400 text-sm mb-4">Smart campus energy management concept focusing on sustainable and efficient power distribution.</p>
+        <div class="flex flex-wrap gap-2"><span class="px-2 py-1 bg-green-500/20 text-green-300 rounded text-xs">Energy</span> <span class="px-2 py-1 bg-green-500/20 text-green-300 rounded text-xs">IoT</span> <span class="px-2 py-1 bg-green-500/20 text-green-300 rounded text-xs">Concept</span>
+        </div>
+       </div>
+      </div>
+     </div><!-- Resume Download -->
+     <div class="text-center mt-12"><a href="assets/Neel_Gholkar_Resume.pdf" download class="inline-block px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white rounded-lg font-semibold transition-all hover:scale-105 animate-pulse-glow"> 📄 Download Resume </a>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="py-24 px-6">
+    <div class="max-w-4xl mx-auto">
+     <div class="text-center mb-16"><span class="code-block text-indigo-400 text-sm">// let's_connect()</span>
+      <h2 class="text-4xl font-bold text-white mt-2 hero-font">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="text-gray-400 mt-4 max-w-lg mx-auto">Have a project in mind or want to collaborate? Feel free to reach out!</p>
+     </div>
+     <div class="glass-effect rounded-2xl p-8 md:p-12">
+      <form id="contact-form" class="space-y-6">
+       <div class="grid md:grid-cols-2 gap-6">
+        <div><label for="name" class="block text-gray-300 text-sm mb-2">Name</label> <input type="text" id="name" placeholder="Your Name" required class="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500 transition-colors">
+        </div>
+        <div><label for="email" class="block text-gray-300 text-sm mb-2">Email</label> <input type="email" id="email" placeholder="your@email.com" required class="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500 transition-colors">
+        </div>
+       </div>
+       <div><label for="subject" class="block text-gray-300 text-sm mb-2">Subject</label> <input type="text" id="subject" placeholder="Project Inquiry" required class="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500 transition-colors">
+       </div>
+       <div><label for="message" class="block text-gray-300 text-sm mb-2">Message</label> <textarea id="message" rows="5" placeholder="Tell me about your project..." required class="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500 transition-colors resize-none"></textarea>
+       </div><button type="submit" class="w-full py-4 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white rounded-lg font-semibold transition-all hover:scale-[1.02] animate-pulse-glow"> Send Message 🚀 </button>
+      </form>
+      <div id="success-message" class="hidden mt-6 p-4 bg-green-500/20 border border-green-500/30 rounded-lg text-green-300 text-center">
+       ✨ Message sent successfully! I'll get back to you soon.
+      </div>
+      <div class="mt-12 pt-8 border-t border-gray-700">
+       <div class="flex flex-col gap-6">
+        <div class="flex items-center gap-3">
+         <div class="w-10 h-10 bg-indigo-500/20 rounded-lg flex items-center justify-center">
+          <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+         </div><a href="mailto:neelgholkar07@gmail.com" class="text-gray-300 hover:text-indigo-400 transition-colors">neelgholkar07@gmail.com</a>
+        </div>
+        <div class="flex items-center gap-3">
+         <div class="w-10 h-10 bg-indigo-500/20 rounded-lg flex items-center justify-center">
+          <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+         </div><span class="text-gray-300">+91 7588699507</span>
+        </div>
+        <div class="flex gap-4 pt-4"><a href="https://github.com/neel765" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-800 hover:bg-indigo-600 rounded-lg flex items-center justify-center transition-colors group">
+          <svg class="w-5 h-5 text-gray-400 group-hover:text-white" fill="currentColor" viewbox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+          </svg></a> <a href="https://linkedin.com/in/neelgholkar" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-800 hover:bg-indigo-600 rounded-lg flex items-center justify-center transition-colors group">
+          <svg class="w-5 h-5 text-gray-400 group-hover:text-white" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+          </svg></a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="py-8 px-6 border-t border-gray-800">
+    <div class="max-w-6xl mx-auto text-center">
+     <p class="text-gray-500 code-block text-sm"><span class="text-indigo-400">&lt;</span>Built with <span class="text-pink-400">❤️</span> by Neel Gholkar<span class="text-indigo-400">/&gt;</span> © 2026</p>
+    </div>
+   </footer>
+  </div><!-- JavaScript -->
+  <script src="script.js"></script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9bcbe423277dd9c7',t:'MTc2ODIxMjkxMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
